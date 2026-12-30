@@ -1,0 +1,12 @@
+# Copy this file to db.properties and fill in your MySQL details.
+# db.properties is NOT committed to git (it holds a password).
+
+# Local MySQL
+db.url=jdbc:mysql://localhost:3306/employeeData
+db.user=root
+db.password=
+
+# Aiven.io example (use the host/port/user/password from the Aiven console):
+# db.url=jdbc:mysql://HOST:PORT/employeeData?sslMode=REQUIRED
+# db.user=avnadmin
+# db.password=...

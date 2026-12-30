@@ -1,0 +1,22 @@
+# Local credentials and configuration
+db.properties
+.env
+.env.*
+*.pem
+*.key
+LOGINS.txt
+
+# Build output and dependencies
+out/
+build/
+*.class
+*.jar
+*.app/
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*.log
